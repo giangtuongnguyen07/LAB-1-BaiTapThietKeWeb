@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="LapZone - Chi tiết Laptop | Nguyễn Giang Tưởng - 6651071092">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>LapZone | Chi tiết sản phẩm</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="Styles/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="Styles/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/style.css" type="text/css">
+    <style>
+        body, h1, h2, h3, h4, h5, h6, p, a, span, li, input, button, td, th { font-family: 'Be Vietnam Pro', sans-serif !important; }
+        .product__item__pic__hover li a i { line-height: 40px; }
+        .specs-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+        .specs-table td { padding: 10px 14px; border-bottom: 1px solid #ebebeb; font-size: 14px; }
+        .specs-table td:first-child { font-weight: 600; width: 220px; color: #1c1c1c; background: #f8f9fa; }
+    </style>
+</head>
+
+<body>
+    <div id="preloder"><div class="loader"></div></div>
+
+    <div class="humberger__menu__overlay"></div>
+    <div class="humberger__menu__wrapper">
+        <div class="humberger__menu__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div>
+        <div class="humberger__menu__cart">
+            <ul>
+                <li><a href="./shop-grid.html"><i class="fa fa-heart"></i> <span class="js-wishlist-count">0</span></a></li>
+                <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> <span class="js-cart-count">0</span></a></li>
+            </ul>
+            <div class="header__cart__price">Giỏ hàng: <span class="js-cart-total">0₫</span></div>
+        </div>
+        <nav class="humberger__menu__nav mobile-menu">
+            <ul>
+                <li><a href="./index.html">Trang chủ</a></li>
+                <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                <li class="active"><a href="#">Trang</a>
+                    <ul class="header__menu__dropdown">
+                        <li><a href="./shop-details.html">Chi tiết sản phẩm</a></li>
+                        <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                        <li><a href="./checkout.html">Thanh toán</a></li>
+                        <li><a href="./blog-details.html">Chi tiết tin tức</a></li>
+                    </ul>
+                </li>
+                <li><a href="./blog.html">Tin tức</a></li>
+                <li><a href="./contact.html">Liên hệ</a></li>
+            </ul>
+        </nav>
+        <div id="mobile-menu-wrap"></div>
+    </div>
+
+    <header class="header">
+        <div class="header__top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="header__top__left">
+                            <ul>
+                                <li><i class="fa fa-envelope"></i> contact@lapzone.vn</li>
+                                <li>Miễn phí vận chuyển toàn quốc đơn từ 10.000.000₫</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="header__top__right">
+                            <div class="header__top__right__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-youtube-play"></i></a>
+                                <a href="#"><i class="fa fa-linkedin"></i></a>
+                                <a href="#"><i class="fa fa-github"></i></a>
+                            </div>
+                            <div class="header__top__right__language">
+                                <img src="Images/language.png" alt="">
+                                <div>Tiếng Việt</div>
+                                <span class="arrow_carrot-down"></span>
+                                <ul><li><a href="#">Tiếng Việt</a></li><li><a href="#">English</a></li></ul>
+                            </div>
+                            <div class="header__top__right__auth"><a href="#"><i class="fa fa-user"></i> Tài Khoản</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3"><div class="header__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div></div>
+                <div class="col-lg-6">
+                    <nav class="header__menu">
+                        <ul>
+                            <li><a href="./index.html">Trang chủ</a></li>
+                            <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                            <li class="active"><a href="#">Trang</a>
+                                <ul class="header__menu__dropdown">
+                                    <li><a href="./shop-details.html">Chi tiết sản phẩm</a></li>
+                                    <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                                    <li><a href="./checkout.html">Thanh toán</a></li>
+                                    <li><a href="./blog-details.html">Chi tiết tin tức</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./blog.html">Tin tức</a></li>
+                            <li><a href="./contact.html">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__cart">
+                        <ul>
+                            <li><a href="./shop-grid.html"><i class="fa fa-heart"></i> <span class="js-wishlist-count">0</span></a></li>
+                            <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> <span class="js-cart-count">0</span></a></li>
+                        </ul>
+                        <div class="header__cart__price">Giỏ hàng: <span class="js-cart-total">0₫</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="humberger__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section class="hero hero-normal">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="hero__categories">
+                        <div class="hero__categories__all"><i class="fa fa-bars"></i><span>Danh mục Laptop</span></div>
+                        <ul>
+                            <li><a href="shop-grid.html?cat=gaming">Laptop Gaming RTX</a></li>
+                            <li><a href="shop-grid.html?cat=macbook">MacBook Air / Pro</a></li>
+                            <li><a href="shop-grid.html?cat=ultrabook">Ultrabook Văn phòng</a></li>
+                            <li><a href="shop-grid.html?cat=workstation">Workstation Đồ họa</a></li>
+                            <li><a href="shop-grid.html?cat=2in1">Laptop Cảm ứng 2-in-1</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="hero__search">
+                        <div class="hero__search__form">
+                            <form action="shop-grid.html">
+                                <div class="hero__search__categories">Tất cả dòng máy <span class="arrow_carrot-down"></span></div>
+                                <input type="text" placeholder="Tìm kiếm laptop...">
+                                <button type="submit" class="site-btn">TÌM KIẾM</button>
+                            </form>
+                        </div>
+                        <div class="hero__search__phone">
+                            <div class="hero__search__phone__icon"><i class="fa fa-phone"></i></div>
+                            <div class="hero__search__phone__text"><h5>0901 234 567</h5><span>Hỗ trợ kỹ thuật 24/7</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="breadcrumb-section set-bg" data-setbg="Images/breadcrumb.jpg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="breadcrumb__text">
+                        <h2 id="detail-breadcrumb-title">Chi Tiết Sản Phẩm</h2>
+                        <div class="breadcrumb__option">
+                            <a href="./index.html">Trang chủ</a>
+                            <a href="./shop-grid.html">Sản phẩm</a>
+                            <span id="detail-breadcrumb-cat">Laptop</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-details spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-6">
+                    <div class="product__details__pic">
+                        <div class="product__details__pic__item">
+                            <img id="detail-main-img" class="product__details__pic__item--large" src="Images/laptop-gaming.jpg" alt="">
+                        </div>
+                        <div class="product__details__pic__slider owl-carousel">
+                            <img data-imgbigurl="Images/laptop-gaming.jpg" src="Images/laptop-gaming.jpg" alt="">
+                            <img data-imgbigurl="Images/laptop-ultrabook.jpg" src="Images/laptop-ultrabook.jpg" alt="">
+                            <img data-imgbigurl="Images/laptop-macbook.jpg" src="Images/laptop-macbook.jpg" alt="">
+                            <img data-imgbigurl="Images/laptop-workstation.jpg" src="Images/laptop-workstation.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="product__details__text">
+                        <h3 id="detail-name">ASUS ROG Strix G16 RTX 4060</h3>
+                        <div class="product__details__rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-half-o"></i>
+                            <span>(24 đánh giá)</span>
+                        </div>
+                        <div class="product__details__price" id="detail-price">34.990.000₫</div>
+                        <p id="detail-desc">ASUS ROG Strix G16 mang đến hiệu năng chiến game đỉnh cao...</p>
+                        <div class="product__details__quantity">
+                            <div class="quantity">
+                                <div class="pro-qty">
+                                    <input type="text" class="js-detail-qty" value="1">
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" id="detail-add-btn" class="primary-btn js-add-cart js-detail-add" data-id="asus-rog-strix-g16">THÊM VÀO GIỎ HÀNG</a>
+                        <a href="#" id="detail-wish-btn" class="heart-icon js-add-wishlist" data-id="asus-rog-strix-g16"><span class="icon_heart_alt"></span></a>
+                        <ul>
+                            <li><b>Tình trạng</b> <span>Còn hàng (Giao ngay trong 2h)</span></li>
+                            <li><b>Bảo hành</b> <span>24 tháng chính hãng • Đổi mới 15 ngày</span></li>
+                            <li><b>Trọng lượng</b> <span id="detail-weight">2.5 kg</span></li>
+                            <li><b>Chia sẻ</b>
+                                <div class="share">
+                                    <a href="#"><i class="fa fa-facebook"></i></a>
+                                    <a href="#"><i class="fa fa-twitter"></i></a>
+                                    <a href="#"><i class="fa fa-instagram"></i></a>
+                                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <div class="product__details__tab">
+                        <ul class="nav nav-tabs" role="tablist">
+                            <li class="nav-item">
+                                <a class="nav-link active" data-toggle="tab" href="#tabs-1" role="tab" aria-selected="true">Thông số kỹ thuật</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="tab" href="#tabs-2" role="tab" aria-selected="false">Mô tả &amp; Ưu đãi</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="tab" href="#tabs-3" role="tab" aria-selected="false">Đánh giá <span>(2)</span></a>
+                            </li>
+                        </ul>
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="tabs-1" role="tabpanel">
+                                <div class="product__details__tab__desc">
+                                    <h6>Cấu hình chi tiết</h6>
+                                    <table class="specs-table">
+                                        <tr><td>Vi xử lý (CPU)</td><td id="spec-cpu"></td></tr>
+                                        <tr><td>Bộ nhớ RAM</td><td id="spec-ram"></td></tr>
+                                        <tr><td>Ổ cứng SSD</td><td id="spec-ssd"></td></tr>
+                                        <tr><td>Card đồ họa (GPU)</td><td id="spec-gpu"></td></tr>
+                                        <tr><td>Màn hình</td><td id="spec-screen"></td></tr>
+                                        <tr><td>Trọng lượng</td><td id="spec-weight"></td></tr>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="tabs-2" role="tabpanel">
+                                <div class="product__details__tab__desc">
+                                    <h6>Ưu đãi độc quyền tại LapZone</h6>
+                                    <p>Tặng kèm balo chống sốc cao cấp, chuột không dây chính hãng và gói vệ sinh, tra keo tản nhiệt miễn phí trọn đời máy. Hỗ trợ trả góp 0% qua thẻ tín dụng hoặc CCCD.</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="tabs-3" role="tabpanel">
+                                <div class="product__details__tab__desc">
+                                    <h6>Đánh giá từ khách hàng</h6>
+                                    <p><strong>Minh Anh (TP.HCM):</strong> Máy chạy cực mát, màn hình đẹp xuất sắc, giao hàng nhanh trong 2 tiếng. Rất hài lòng với dịch vụ của LapZone!</p>
+                                    <p><strong>Hoàng Nam (Hà Nội):</strong> Cấu hình đúng mô tả, nguyên seal chính hãng, được tặng thêm balo và chuột rất tiện.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="related-product">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12"><div class="section-title related__product__title"><h2>Sản Phẩm Liên Quan</h2></div></div>
+            </div>
+            <div class="row" id="related-products-row"></div>
+        </div>
+    </section>
+
+    <footer class="footer spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__about__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div>
+                        <ul>
+                            <li>Địa chỉ: 450 Lê Văn Việt, TP. Thủ Đức, TP.HCM</li>
+                            <li>Hotline: 0901 234 567</li>
+                            <li>Email: contact@lapzone.vn</li>
+                            <li>SV: Nguyễn Giang Tưởng (6651071092)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-6 offset-lg-1">
+                    <div class="footer__widget">
+                        <h6>Liên Kết Nhanh</h6>
+                        <ul>
+                            <li><a href="./index.html">Trang chủ</a></li>
+                            <li><a href="./shop-grid.html">Danh sách Laptop</a></li>
+                            <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                            <li><a href="./checkout.html">Thanh toán</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="./blog.html">Tin tức công nghệ</a></li>
+                            <li><a href="./contact.html">Liên hệ hỗ trợ</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer__widget">
+                        <h6>Nhận Tin Khuyến Mãi</h6>
+                        <p>Đăng ký email để nhận thông báo giảm giá mới nhất từ LapZone.</p>
+                        <form action="#"><input type="text" placeholder="Nhập email của bạn..."><button type="submit" class="site-btn">Đăng ký</button></form>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer__copyright">
+                        <div class="footer__copyright__text"><p>Copyright &copy; 2026 LapZone | Thiết kế bởi <strong>Nguyễn Giang Tưởng - MSSV: 6651071092</strong></p></div>
+                        <div class="footer__copyright__payment"><img src="Images/payment-item.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Scripts/jquery-3.3.1.min.js"></script>
+    <script src="Scripts/bootstrap.min.js"></script>
+    <script src="Scripts/jquery.nice-select.min.js"></script>
+    <script src="Scripts/jquery-ui.min.js"></script>
+    <script src="Scripts/jquery.slicknav.js"></script>
+    <script src="Scripts/mixitup.min.js"></script>
+    <script src="Scripts/owl.carousel.min.js"></script>
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/lapzone.js"></script>
+    <script>
+        (function () {
+            var params = new URLSearchParams(window.location.search);
+            var id = params.get('id') || 'asus-rog-strix-g16';
+            var prod = window.LAPZONE_PRODUCTS.find(function (p) { return p.id === id; }) || window.LAPZONE_PRODUCTS[0];
+            document.title = 'LapZone | ' + prod.name;
+            document.getElementById('detail-breadcrumb-title').textContent = prod.name;
+            document.getElementById('detail-breadcrumb-cat').textContent = prod.categoryName;
+            document.getElementById('detail-main-img').src = prod.img;
+            document.getElementById('detail-name').textContent = prod.name;
+            document.getElementById('detail-price').textContent = formatVND(prod.price);
+            document.getElementById('detail-desc').textContent = prod.desc;
+            document.getElementById('detail-weight').textContent = prod.weight;
+            document.getElementById('detail-add-btn').setAttribute('data-id', prod.id);
+            document.getElementById('detail-wish-btn').setAttribute('data-id', prod.id);
+            document.getElementById('spec-cpu').textContent = prod.cpu;
+            document.getElementById('spec-ram').textContent = prod.ram;
+            document.getElementById('spec-ssd').textContent = prod.ssd;
+            document.getElementById('spec-gpu').textContent = prod.gpu;
+            document.getElementById('spec-screen').textContent = prod.screen;
+            document.getElementById('spec-weight').textContent = prod.weight;
+
+            var related = window.LAPZONE_PRODUCTS.filter(function (p) { return p.id !== prod.id; }).slice(0, 4);
+            document.getElementById('related-products-row').innerHTML = related.map(function (p) {
+                return '<div class="col-lg-3 col-md-4 col-sm-6">' +
+                    '<div class="product__item">' +
+                        '<div class="product__item__pic set-bg" style="background-image:url(\'' + p.img + '\')">' +
+                            '<ul class="product__item__pic__hover">' +
+                                '<li><a href="#" class="js-add-wishlist" data-id="' + p.id + '"><i class="fa fa-heart"></i></a></li>' +
+                                '<li><a href="shop-details.html?id=' + p.id + '"><i class="fa fa-eye"></i></a></li>' +
+                                '<li><a href="#" class="js-add-cart" data-id="' + p.id + '"><i class="fa fa-shopping-cart"></i></a></li>' +
+                            '</ul>' +
+                        '</div>' +
+                        '<div class="product__item__text">' +
+                            '<h6><a href="shop-details.html?id=' + p.id + '">' + p.name + '</a></h6>' +
+                            '<h5>' + formatVND(p.price) + '</h5>' +
+                        '</div>' +
+                    '</div>' +
+                '</div>';
+            }).join('');
+        })();
+    </script>
+</body>
+
+</html>

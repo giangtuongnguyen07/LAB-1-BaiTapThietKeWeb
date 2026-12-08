@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="LapZone - Liên hệ | Nguyễn Giang Tưởng - 6651071092">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>LapZone | Liên Hệ</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="Styles/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="Styles/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/style.css" type="text/css">
+    <style>
+        body, h1, h2, h3, h4, h5, h6, p, a, span, li, input, textarea, button { font-family: 'Be Vietnam Pro', sans-serif !important; }
+    </style>
+</head>
+
+<body>
+    <div id="preloder"><div class="loader"></div></div>
+
+    <div class="humberger__menu__overlay"></div>
+    <div class="humberger__menu__wrapper">
+        <div class="humberger__menu__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div>
+        <div class="humberger__menu__cart">
+            <ul>
+                <li><a href="./shop-grid.html"><i class="fa fa-heart"></i> <span class="js-wishlist-count">0</span></a></li>
+                <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> <span class="js-cart-count">0</span></a></li>
+            </ul>
+            <div class="header__cart__price">Giỏ hàng: <span class="js-cart-total">0₫</span></div>
+        </div>
+        <nav class="humberger__menu__nav mobile-menu">
+            <ul>
+                <li><a href="./index.html">Trang chủ</a></li>
+                <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                <li><a href="#">Trang</a>
+                    <ul class="header__menu__dropdown">
+                        <li><a href="./shop-details.html">Chi tiết sản phẩm</a></li>
+                        <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                        <li><a href="./checkout.html">Thanh toán</a></li>
+                        <li><a href="./blog-details.html">Chi tiết tin tức</a></li>
+                    </ul>
+                </li>
+                <li><a href="./blog.html">Tin tức</a></li>
+                <li class="active"><a href="./contact.html">Liên hệ</a></li>
+            </ul>
+        </nav>
+        <div id="mobile-menu-wrap"></div>
+    </div>
+
+    <header class="header">
+        <div class="header__top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="header__top__left">
+                            <ul>
+                                <li><i class="fa fa-envelope"></i> contact@lapzone.vn</li>
+                                <li>Miễn phí vận chuyển toàn quốc đơn từ 10.000.000₫</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="header__top__right">
+                            <div class="header__top__right__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-youtube-play"></i></a>
+                                <a href="#"><i class="fa fa-linkedin"></i></a>
+                                <a href="#"><i class="fa fa-github"></i></a>
+                            </div>
+                            <div class="header__top__right__language">
+                                <img src="Images/language.png" alt="">
+                                <div>Tiếng Việt</div>
+                                <span class="arrow_carrot-down"></span>
+                                <ul><li><a href="#">Tiếng Việt</a></li><li><a href="#">English</a></li></ul>
+                            </div>
+                            <div class="header__top__right__auth"><a href="#"><i class="fa fa-user"></i>Tài Khoản</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3"><div class="header__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div></div>
+                <div class="col-lg-6">
+                    <nav class="header__menu">
+                        <ul>
+                            <li><a href="./index.html">Trang chủ</a></li>
+                            <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                            <li><a href="#">Trang</a>
+                                <ul class="header__menu__dropdown">
+                                    <li><a href="./shop-details.html">Chi tiết sản phẩm</a></li>
+                                    <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                                    <li><a href="./checkout.html">Thanh toán</a></li>
+                                    <li><a href="./blog-details.html">Chi tiết tin tức</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./blog.html">Tin tức</a></li>
+                            <li class="active"><a href="./contact.html">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__cart">
+                        <ul>
+                            <li><a href="./shop-grid.html"><i class="fa fa-heart"></i> <span class="js-wishlist-count">0</span></a></li>
+                            <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> <span class="js-cart-count">0</span></a></li>
+                        </ul>
+                        <div class="header__cart__price">Giỏ hàng: <span class="js-cart-total">0₫</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="humberger__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section class="breadcrumb-section set-bg" data-setbg="Images/breadcrumb.jpg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="breadcrumb__text">
+                        <h2>Liên Hệ LapZone</h2>
+                        <div class="breadcrumb__option">
+                            <a href="./index.html">Trang chủ</a>
+                            <span>Liên hệ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3 col-sm-6 text-center">
+                    <div class="contact__widget">
+                        <span class="icon_phone"></span>
+                        <h4>Hotline</h4>
+                        <p>0901 234 567</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 text-center">
+                    <div class="contact__widget">
+                        <span class="icon_pin_alt"></span>
+                        <h4>Địa Chỉ</h4>
+                        <p>450 Lê Văn Việt, TP. Thủ Đức, TP.HCM</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 text-center">
+                    <div class="contact__widget">
+                        <span class="icon_clock_alt"></span>
+                        <h4>Giờ Mở Cửa</h4>
+                        <p>08:30 - 21:00 (T2 - CN)</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 text-center">
+                    <div class="contact__widget">
+                        <span class="icon_mail_alt"></span>
+                        <h4>Email</h4>
+                        <p>contact@lapzone.vn</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="contact-form spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="contact__form__title">
+                        <h2>Gửi Tin Nhắn Tư Vấn</h2>
+                    </div>
+                </div>
+            </div>
+            <form id="contact-msg-form">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6">
+                        <input type="text" required placeholder="Họ và tên của bạn">
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <input type="email" required placeholder="Email liên hệ">
+                    </div>
+                    <div class="col-lg-12 text-center">
+                        <textarea required placeholder="Nội dung cần tư vấn (VD: Tư vấn laptop cho sinh viên, báo giá nâng cấp RAM...)"></textarea>
+                        <button type="submit" class="site-btn">GỬI TIN NHẮN</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__about__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div>
+                        <ul>
+                            <li>Địa chỉ: 450 Lê Văn Việt, TP. Thủ Đức, TP.HCM</li>
+                            <li>Hotline: 0901 234 567</li>
+                            <li>Email: contact@lapzone.vn</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-6 offset-lg-1">
+                    <div class="footer__widget">
+                        <h6>Liên Kết Nhanh</h6>
+                        <ul>
+                            <li><a href="./index.html">Trang chủ</a></li>
+                            <li><a href="./shop-grid.html">Danh sách Laptop</a></li>
+                            <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                            <li><a href="./checkout.html">Thanh toán</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="./blog.html">Tin tức công nghệ</a></li>
+                            <li><a href="./contact.html">Liên hệ hỗ trợ</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer__widget">
+                        <h6>Nhận Tin Khuyến Mãi</h6>
+                        <p>Đăng ký email để nhận thông báo giảm giá mới nhất từ LapZone.</p>
+                        <form action="#"><input type="text" placeholder="Nhập email của bạn..."><button type="submit" class="site-btn">Đăng ký</button></form>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer__copyright">
+                        <div class="footer__copyright__text"><p>Copyright &copy; 2026 LapZone | Thiết kế bởi <strong>Nguyễn Giang Tưởng - MSSV: 6651071092</strong></p></div>
+                        <div class="footer__copyright__payment"><img src="Images/payment-item.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Scripts/jquery-3.3.1.min.js"></script>
+    <script src="Scripts/bootstrap.min.js"></script>
+    <script src="Scripts/jquery.nice-select.min.js"></script>
+    <script src="Scripts/jquery-ui.min.js"></script>
+    <script src="Scripts/jquery.slicknav.js"></script>
+    <script src="Scripts/mixitup.min.js"></script>
+    <script src="Scripts/owl.carousel.min.js"></script>
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/lapzone.js"></script>
+    <script>
+        document.getElementById('contact-msg-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            showToast('Cảm ơn bạn đã liên hệ! LapZone sẽ phản hồi qua email sớm nhất.');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>

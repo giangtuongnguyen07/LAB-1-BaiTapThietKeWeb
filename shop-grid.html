@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="LapZone - Cửa hàng Laptop chính hãng | Nguyễn Giang Tưởng - 6651071092">
+    <meta name="keywords" content="LapZone, Laptop Gaming, MacBook, Ultrabook, Cửa hàng">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>LapZone | Danh sách Laptop</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="Styles/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="Styles/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="Styles/style.css" type="text/css">
+    <style>
+        body, h1, h2, h3, h4, h5, h6, p, a, span, li, input, button, select { font-family: 'Be Vietnam Pro', sans-serif !important; }
+        .product__item__pic__hover li a i { line-height: 40px; }
+        .latest-product__item__pic img { width: 110px; height: 90px; object-fit: cover; border-radius: 4px; }
+        .sidebar__item__color label.active-filter { font-weight: 700; color: #7fad39; }
+        .cat-filter-link.active { color: #7fad39 !important; font-weight: 700; }
+    </style>
+</head>
+
+<body>
+    <div id="preloder"><div class="loader"></div></div>
+
+    <!-- Humberger Begin -->
+    <div class="humberger__menu__overlay"></div>
+    <div class="humberger__menu__wrapper">
+        <div class="humberger__menu__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div>
+        <div class="humberger__menu__cart">
+            <ul>
+                <li><a href="./shop-grid.html"><i class="fa fa-heart"></i> <span class="js-wishlist-count">0</span></a></li>
+                <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> <span class="js-cart-count">0</span></a></li>
+            </ul>
+            <div class="header__cart__price">Giỏ hàng: <span class="js-cart-total">0₫</span></div>
+        </div>
+        <nav class="humberger__menu__nav mobile-menu">
+            <ul>
+                <li><a href="./index.html">Trang chủ</a></li>
+                <li class="active"><a href="./shop-grid.html">Sản phẩm</a></li>
+                <li><a href="#">Trang</a>
+                    <ul class="header__menu__dropdown">
+                        <li><a href="./shop-details.html">Chi tiết sản phẩm</a></li>
+                        <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                        <li><a href="./checkout.html">Thanh toán</a></li>
+                        <li><a href="./blog-details.html">Chi tiết tin tức</a></li>
+                    </ul>
+                </li>
+                <li><a href="./blog.html">Tin tức</a></li>
+                <li><a href="./contact.html">Liên hệ</a></li>
+            </ul>
+        </nav>
+        <div id="mobile-menu-wrap"></div>
+    </div>
+    <!-- Humberger End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="header__top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="header__top__left">
+                            <ul>
+                                <li><i class="fa fa-envelope"></i> contact@lapzone.vn</li>
+                                <li>Miễn phí vận chuyển toàn quốc đơn từ 10.000.000₫</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="header__top__right">
+                            <div class="header__top__right__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-youtube-play"></i></a>
+                                <a href="#"><i class="fa fa-linkedin"></i></a>
+                                <a href="#"><i class="fa fa-github"></i></a>
+                            </div>
+                            <div class="header__top__right__language">
+                                <img src="Images/language.png" alt="">
+                                <div>Tiếng Việt</div>
+                                <span class="arrow_carrot-down"></span>
+                                <ul>
+                                    <li><a href="#">Tiếng Việt</a></li>
+                                    <li><a href="#">English</a></li>
+                                </ul>
+                            </div>
+                            <div class="header__top__right__auth">
+                                <a href="#"><i class="fa fa-user"></i> Tài Khoản </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="header__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div>
+                </div>
+                <div class="col-lg-6">
+                    <nav class="header__menu">
+                        <ul>
+                            <li><a href="./index.html">Trang chủ</a></li>
+                            <li class="active"><a href="./shop-grid.html">Sản phẩm</a></li>
+                            <li><a href="#">Trang</a>
+                                <ul class="header__menu__dropdown">
+                                    <li><a href="./shop-details.html">Chi tiết sản phẩm</a></li>
+                                    <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                                    <li><a href="./checkout.html">Thanh toán</a></li>
+                                    <li><a href="./blog-details.html">Chi tiết tin tức</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./blog.html">Tin tức</a></li>
+                            <li><a href="./contact.html">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3">
+                    <div class="header__cart">
+                        <ul>
+                            <li><a href="./shop-grid.html"><i class="fa fa-heart"></i> <span class="js-wishlist-count">0</span></a></li>
+                            <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> <span class="js-cart-count">0</span></a></li>
+                        </ul>
+                        <div class="header__cart__price">Giỏ hàng: <span class="js-cart-total">0₫</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="humberger__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+
+    <!-- Hero Section Begin -->
+    <section class="hero hero-normal">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="hero__categories">
+                        <div class="hero__categories__all">
+                            <i class="fa fa-bars"></i>
+                            <span>Danh mục Laptop</span>
+                        </div>
+                        <ul>
+                            <li><a href="shop-grid.html?cat=gaming">Laptop Gaming RTX</a></li>
+                            <li><a href="shop-grid.html?cat=macbook">MacBook Air / Pro</a></li>
+                            <li><a href="shop-grid.html?cat=ultrabook">Ultrabook Văn phòng</a></li>
+                            <li><a href="shop-grid.html?cat=workstation">Workstation Đồ họa</a></li>
+                            <li><a href="shop-grid.html?cat=2in1">Laptop Cảm ứng 2-in-1</a></li>
+                            <li><a href="shop-grid.html?cat=accessories">Phụ kiện &amp; Linh kiện</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="hero__search">
+                        <div class="hero__search__form">
+                            <form action="shop-grid.html">
+                                <div class="hero__search__categories">Tất cả dòng máy <span class="arrow_carrot-down"></span></div>
+                                <input type="text" id="shop-search-input" placeholder="Tìm kiếm laptop (VD: ASUS, MacBook, Dell...)">
+                                <button type="submit" class="site-btn">TÌM KIẾM</button>
+                            </form>
+                        </div>
+                        <div class="hero__search__phone">
+                            <div class="hero__search__phone__icon"><i class="fa fa-phone"></i></div>
+                            <div class="hero__search__phone__text">
+                                <h5>0901 234 567</h5>
+                                <span>Hỗ trợ kỹ thuật 24/7</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- Breadcrumb Section Begin -->
+    <section class="breadcrumb-section set-bg" data-setbg="Images/breadcrumb.jpg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="breadcrumb__text">
+                        <h2>Cửa Hàng Laptop</h2>
+                        <div class="breadcrumb__option">
+                            <a href="./index.html">Trang chủ</a>
+                            <span>Sản phẩm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Breadcrumb Section End -->
+
+    <!-- Product Section Begin -->
+    <section class="product spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-5">
+                    <div class="sidebar">
+                        <div class="sidebar__item">
+                            <h4>Danh Mục</h4>
+                            <ul>
+                                <li><a href="#" class="cat-filter-link active" data-cat="all">Tất cả sản phẩm</a></li>
+                                <li><a href="#" class="cat-filter-link" data-cat="gaming">Laptop Gaming</a></li>
+                                <li><a href="#" class="cat-filter-link" data-cat="macbook">MacBook Apple</a></li>
+                                <li><a href="#" class="cat-filter-link" data-cat="ultrabook">Ultrabook Văn phòng</a></li>
+                                <li><a href="#" class="cat-filter-link" data-cat="workstation">Workstation Đồ họa</a></li>
+                                <li><a href="#" class="cat-filter-link" data-cat="2in1">Laptop 2-in-1</a></li>
+                                <li><a href="#" class="cat-filter-link" data-cat="accessories">Phụ kiện Laptop</a></li>
+                            </ul>
+                        </div>
+                        <div class="sidebar__item">
+                            <h4>Thương Hiệu</h4>
+                            <div class="sidebar__item__size">
+                                <label class="brand-filter" data-brand="all">Tất cả <input type="radio" name="brand" checked></label>
+                            </div>
+                            <div class="sidebar__item__size">
+                                <label class="brand-filter" data-brand="ASUS">ASUS <input type="radio" name="brand"></label>
+                            </div>
+                            <div class="sidebar__item__size">
+                                <label class="brand-filter" data-brand="Apple">Apple <input type="radio" name="brand"></label>
+                            </div>
+                            <div class="sidebar__item__size">
+                                <label class="brand-filter" data-brand="Dell">Dell <input type="radio" name="brand"></label>
+                            </div>
+                            <div class="sidebar__item__size">
+                                <label class="brand-filter" data-brand="Lenovo">Lenovo <input type="radio" name="brand"></label>
+                            </div>
+                            <div class="sidebar__item__size">
+                                <label class="brand-filter" data-brand="HP">HP <input type="radio" name="brand"></label>
+                            </div>
+                        </div>
+                        <div class="sidebar__item">
+                            <div class="latest-product__text">
+                                <h4>Mới Về Kho</h4>
+                                <div class="latest-product__slider owl-carousel">
+                                    <div class="latest-prdouct__slider__item">
+                                        <a href="shop-details.html?id=asus-rog-strix-g16" class="latest-product__item">
+                                            <div class="latest-product__item__pic"><img src="Images/laptop-gaming.jpg" alt=""></div>
+                                            <div class="latest-product__item__text"><h6>ASUS ROG Strix G16</h6><span>34.990.000₫</span></div>
+                                        </a>
+                                        <a href="shop-details.html?id=macbook-pro-14-m3" class="latest-product__item">
+                                            <div class="latest-product__item__pic"><img src="Images/laptop-macbook.jpg" alt=""></div>
+                                            <div class="latest-product__item__text"><h6>MacBook Pro 14 M3</h6><span>46.990.000₫</span></div>
+                                        </a>
+                                        <a href="shop-details.html?id=dell-xps-13-9340" class="latest-product__item">
+                                            <div class="latest-product__item__pic"><img src="Images/laptop-ultrabook.jpg" alt=""></div>
+                                            <div class="latest-product__item__text"><h6>Dell XPS 13 9340</h6><span>38.490.000₫</span></div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-9 col-md-7">
+                    <div class="product__discount">
+                        <div class="section-title product__discount__title">
+                            <h2>Đang Giảm Giá Sốc</h2>
+                        </div>
+                        <div class="row">
+                            <div class="product__discount__slider owl-carousel">
+                                <div class="col-lg-4">
+                                    <div class="product__discount__item">
+                                        <div class="product__discount__item__pic set-bg" data-setbg="Images/laptop-gaming.jpg">
+                                            <div class="product__discount__percent">-11%</div>
+                                            <ul class="product__item__pic__hover">
+                                                <li><a href="#" class="js-add-wishlist" data-id="acer-nitro-v-15"><i class="fa fa-heart"></i></a></li>
+                                                <li><a href="shop-details.html?id=acer-nitro-v-15"><i class="fa fa-eye"></i></a></li>
+                                                <li><a href="#" class="js-add-cart" data-id="acer-nitro-v-15"><i class="fa fa-shopping-cart"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="product__discount__item__text">
+                                            <span>Laptop Gaming</span>
+                                            <h5><a href="shop-details.html?id=acer-nitro-v-15">Acer Nitro V 15 RTX 4050</a></h5>
+                                            <div class="product__item__price">23.490.000₫ <span>26.490.000₫</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product__discount__item">
+                                        <div class="product__discount__item__pic set-bg" data-setbg="Images/laptop-ultrabook.jpg">
+                                            <div class="product__discount__percent">-9%</div>
+                                            <ul class="product__item__pic__hover">
+                                                <li><a href="#" class="js-add-wishlist" data-id="asus-zenbook-14-oled"><i class="fa fa-heart"></i></a></li>
+                                                <li><a href="shop-details.html?id=asus-zenbook-14-oled"><i class="fa fa-eye"></i></a></li>
+                                                <li><a href="#" class="js-add-cart" data-id="asus-zenbook-14-oled"><i class="fa fa-shopping-cart"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="product__discount__item__text">
+                                            <span>Ultrabook</span>
+                                            <h5><a href="shop-details.html?id=asus-zenbook-14-oled">ASUS Zenbook 14 OLED</a></h5>
+                                            <div class="product__item__price">26.490.000₫ <span>28.990.000₫</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="product__discount__item">
+                                        <div class="product__discount__item__pic set-bg" data-setbg="Images/laptop-accessories.jpg">
+                                            <div class="product__discount__percent">-17%</div>
+                                            <ul class="product__item__pic__hover">
+                                                <li><a href="#" class="js-add-wishlist" data-id="combo-phu-kien-lapzone"><i class="fa fa-heart"></i></a></li>
+                                                <li><a href="shop-details.html?id=combo-phu-kien-lapzone"><i class="fa fa-eye"></i></a></li>
+                                                <li><a href="#" class="js-add-cart" data-id="combo-phu-kien-lapzone"><i class="fa fa-shopping-cart"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="product__discount__item__text">
+                                            <span>Phụ kiện</span>
+                                            <h5><a href="shop-details.html?id=combo-phu-kien-lapzone">Combo Phím Chuột + Giá Đỡ</a></h5>
+                                            <div class="product__item__price">2.490.000₫ <span>2.990.000₫</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="filter__item">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-5">
+                                <div class="filter__sort">
+                                    <span>Sắp xếp</span>
+                                    <select id="shop-sort-select">
+                                        <option value="default">Mặc định</option>
+                                        <option value="price-asc">Giá thấp đến cao</option>
+                                        <option value="price-desc">Giá cao đến thấp</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-4">
+                                <div class="filter__found">
+                                    <h6><span id="product-count">12</span> Sản phẩm được tìm thấy</h6>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-3">
+                                <div class="filter__option">
+                                    <span class="icon_grid-2x2"></span>
+                                    <span class="icon_ul"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row" id="shop-product-list"></div>
+                    <div class="product__pagination">
+                        <a href="#">1</a>
+                        <a href="#">2</a>
+                        <a href="#"><i class="fa fa-long-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Product Section End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__about__logo"><a href="./index.html"><img src="Images/logo.png" alt="LapZone"></a></div>
+                        <ul>
+                            <li>Địa chỉ: 450 Lê Văn Việt, TP. Thủ Đức, TP.HCM</li>
+                            <li>Hotline: 0901 234 567</li>
+                            <li>Email: contact@lapzone.vn</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-6 offset-lg-1">
+                    <div class="footer__widget">
+                        <h6>Liên Kết Nhanh</h6>
+                        <ul>
+                            <li><a href="./index.html">Trang chủ</a></li>
+                            <li><a href="./shop-grid.html">Danh sách Laptop</a></li>
+                            <li><a href="./shop-details.html">Chi tiết sản phẩm</a></li>
+                            <li><a href="./shoping-cart.html">Giỏ hàng</a></li>
+                            <li><a href="./checkout.html">Thanh toán</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="./blog.html">Tin tức công nghệ</a></li>
+                            <li><a href="./contact.html">Liên hệ hỗ trợ</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer__widget">
+                        <h6>Nhận Tin Khuyến Mãi</h6>
+                        <p>Đăng ký email để nhận thông báo giảm giá mới nhất từ LapZone.</p>
+                        <form action="#">
+                            <input type="text" placeholder="Nhập email của bạn...">
+                            <button type="submit" class="site-btn">Đăng ký</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer__copyright">
+                        <div class="footer__copyright__text">
+                            <p>Copyright &copy; 2026 LapZone | Thiết kế bởi <strong>Nguyễn Giang Tưởng - MSSV: 6651071092</strong></p>
+                        </div>
+                        <div class="footer__copyright__payment"><img src="Images/payment-item.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <script src="Scripts/jquery-3.3.1.min.js"></script>
+    <script src="Scripts/bootstrap.min.js"></script>
+    <script src="Scripts/jquery.nice-select.min.js"></script>
+    <script src="Scripts/jquery-ui.min.js"></script>
+    <script src="Scripts/jquery.slicknav.js"></script>
+    <script src="Scripts/mixitup.min.js"></script>
+    <script src="Scripts/owl.carousel.min.js"></script>
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/lapzone.js"></script>
+    <script>
+        (function () {
+            var params = new URLSearchParams(window.location.search);
+            var activeCat = params.get('cat') || 'all';
+            var activeBrand = 'all';
+            var searchQuery = (params.get('q') || '').trim().toLowerCase();
+            if (searchQuery) {
+                var inp = document.getElementById('shop-search-input');
+                if (inp) inp.value = params.get('q');
+            }
+
+            function renderProducts() {
+                var sortVal = $('#shop-sort-select').val() || 'default';
+                var list = window.LAPZONE_PRODUCTS.filter(function (p) {
+                    var okCat = (activeCat === 'all' || p.category === activeCat);
+                    var okBrand = (activeBrand === 'all' || p.brand === activeBrand);
+                    var okQuery = (!searchQuery || p.name.toLowerCase().indexOf(searchQuery) !== -1 || p.specs.toLowerCase().indexOf(searchQuery) !== -1 || p.brand.toLowerCase().indexOf(searchQuery) !== -1);
+                    return okCat && okBrand && okQuery;
+                });
+                if (sortVal === 'price-asc') list.sort(function (a, b) { return a.price - b.price; });
+                if (sortVal === 'price-desc') list.sort(function (a, b) { return b.price - a.price; });
+
+                document.getElementById('product-count').textContent = list.length;
+                var container = document.getElementById('shop-product-list');
+                if (list.length === 0) {
+                    container.innerHTML = '<div class="col-lg-12 text-center py-5"><h5>Không tìm thấy laptop phù hợp.</h5><a href="shop-grid.html" class="primary-btn mt-3">Xem tất cả sản phẩm</a></div>';
+                    return;
+                }
+                container.innerHTML = list.map(function (p) {
+                    return '<div class="col-lg-4 col-md-6 col-sm-6">' +
+                        '<div class="product__item">' +
+                            '<div class="product__item__pic set-bg" style="background-image:url(\'' + p.img + '\')">' +
+                                '<ul class="product__item__pic__hover">' +
+                                    '<li><a href="#" class="js-add-wishlist" data-id="' + p.id + '"><i class="fa fa-heart"></i></a></li>' +
+                                    '<li><a href="shop-details.html?id=' + p.id + '"><i class="fa fa-eye"></i></a></li>' +
+                                    '<li><a href="#" class="js-add-cart" data-id="' + p.id + '"><i class="fa fa-shopping-cart"></i></a></li>' +
+                                '</ul>' +
+                            '</div>' +
+                            '<div class="product__item__text">' +
+                                '<h6><a href="shop-details.html?id=' + p.id + '">' + p.name + '</a></h6>' +
+                                '<h5>' + formatVND(p.price) + '</h5>' +
+                            '</div>' +
+                        '</div>' +
+                    '</div>';
+                }).join('');
+            }
+
+            document.querySelectorAll('.cat-filter-link').forEach(function (link) {
+                if (link.getAttribute('data-cat') === activeCat) {
+                    document.querySelectorAll('.cat-filter-link').forEach(function (l) { l.classList.remove('active'); });
+                    link.classList.add('active');
+                }
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelectorAll('.cat-filter-link').forEach(function (l) { l.classList.remove('active'); });
+                    link.classList.add('active');
+                    activeCat = link.getAttribute('data-cat');
+                    renderProducts();
+                });
+            });
+
+            document.querySelectorAll('.brand-filter').forEach(function (lbl) {
+                lbl.addEventListener('click', function () {
+                    activeBrand = lbl.getAttribute('data-brand');
+                    renderProducts();
+                });
+            });
+
+            $(document).ready(function () {
+                $('#shop-sort-select').on('change', renderProducts);
+                renderProducts();
+            });
+        })();
+    </script>
+</body>
+
+</html>
